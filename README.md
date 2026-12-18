@@ -66,8 +66,8 @@ For a medical screening application, **recall on the positive class is the metri
 ## Run locally
 
 ```bash
-git clone https://github.com/prashantdagar001/Parkinson-prediction.git
-cd Parkinson-prediction
+git clone https://github.com/prashantdagar001/Parkinson-Detection.git
+cd Parkinson-Detection
 
 pip install -r requirements.txt
 
